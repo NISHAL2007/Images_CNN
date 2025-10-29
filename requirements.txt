@@ -1,0 +1,9 @@
+tensorflow
+keras
+numpy
+matplotlib
+scikit-learn
+gradio
+joblib
+pandas
+seaborn
